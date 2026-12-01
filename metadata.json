@@ -1,0 +1,8 @@
+{
+  "name": "Walisson Tavares | Psicólogo Clínico",
+  "description": "Psicoterapia baseada em evidências (TCC e Terapia Focada na Compaixão) com foco em Ansiedade, Depressão e Traumas. Atendimento presencial em Caruaru-PE e online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
